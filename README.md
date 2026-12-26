@@ -572,7 +572,7 @@ https://github.com/3331616564/YouXia/releases/latest/download/update.json
   "notes": ["更新说明"],
   "download_url": "https://github.com/3331616564/YouXia/releases/latest/download/YouXia.exe",
   "sha256": "b49f3d2162718d2d2634de3859799a0aa24c4fe7f965437be2c42f7d22598a05",
-  "size": 49472576,
+  "size": 49500506,
   "page_url": "https://github.com/3331616564/YouXia/releases/latest"
 }
 ```
